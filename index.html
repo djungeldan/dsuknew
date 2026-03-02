@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan's Website</title>
+    <!-- Google Fonts: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for Socials -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="rain-container"></div>
+    <div class="container">
+        <div class="profile-wrapper">
+            <!-- Uses placehold.co by default if profile.jpg is missing -->
+            <img id="profile-pic" src="profile.jpg" alt="Dan"
+                onerror="this.onerror=null; this.src='https://placehold.co/300x300?text=Dan';">
+            <div id="sunglasses" class="sunglasses hidden"></div>
+        </div>
+        <h1>Hi, I'm <span id="dan-text" style="cursor: pointer;">Dan</span>! This is my website.</h1>
+        <div class="social-links">
+            <a href="https://linkedin.com/in/dansilvercyber" target="_blank" aria-label="LinkedIn"><i
+                    class="ph ph-linkedin-logo"></i></a>
+            <a href="https://www.instagram.com/mfscraniel" target="_blank" aria-label="Instagram"><i
+                    class="ph ph-instagram-logo"></i></a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
